@@ -1,6 +1,6 @@
 # Welcome to relit
 
-Relit - short for reverse literate programming, and also as 'relit' evocative of illuminating and relighting the quality of algorithm publications - is a technique and tool for writing about algorithms, programs, proofs or other formal documents.
+Relit - short for **re**verse **lit**erate programming, and also evocative of illuminating and relighting the quality of algorithm publications - is a technique and tool for easily and reliably writing about algorithms, programs, proofs or other formal material.
 
 The paper eulerPaper.pdf explains relit in detail, by introducing a new, elegant Euler cycle algorithm.
 
