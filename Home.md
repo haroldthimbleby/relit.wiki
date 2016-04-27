@@ -2,6 +2,6 @@
 
 Relit - short for **re**verse **lit**erate programming, and also evocative of illuminating and relighting the quality of algorithm publications - is a technique and tool for easily and reliably writing about algorithms, programs, proofs or other formal material.
 
-The paper eulerPaper.pdf explains relit in detail, by introducing a new, elegant Euler cycle algorithm.
+The paper [eulerPaper.pdf](https://github.com/haroldthimbleby/relit/blob/master/eulerPaper.pdf) explains relit in detail, by introducing a new, elegant Euler cycle algorithm.
 
-The file relit.1 is a standard Unix manual for relit.
+The file [relit.1](https://github.com/haroldthimbleby/relit/blob/master/relit.1) is a standard Unix manual for relit.
